@@ -29,3 +29,12 @@ Submitted to make.fun with the user's confirmation; final signing done by the us
 ```
 MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py && wc -c /tmp/out/entry.txt
 ```
+
+## Why this line
+
+Every expired-session notice is really two messages: the polite one on
+screen, and the truth that the system sat on the news. This line lets
+the system confess the timing -- it knew an hour ago, watched you
+rebuild a form you cannot reconstruct, and spoke only at Submit -- and
+then hides behind the oldest excuse in software, "for your
+protection". The pain lands last, where the gate wants it.
